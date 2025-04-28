@@ -24,7 +24,7 @@
 - Автоматическое обновление данных
 
 ## 2. Use Case диаграмма
-![Use Case Diagram](assets/use_case_diagram.png)
+![Use Case Diagram](assets/Diagrams/useCaseDiagram.png)
 
 **Акторы:**
 - Пользователь (основной актор)
