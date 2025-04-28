@@ -33,10 +33,10 @@ graph TD
 | `SearchComponents.kt`| **Поиск и история**:<br>- Диалог `dSearch`<br>- Список `SearchHistoryList`   |
 
 ### 3. Ресурсы (res/)
-![Структура ресурсов](images/res_structure.png)
+<img src="https://github.com/fpmi-pmvs2025/pmvs11a-lab8-the-seal-army/blob/f376e8f1421231fb36f22e160b1f776dbc767f31/assets/Diagrams/resDiagram.png" alt="Структура ресурсов" width="600"/>
 
 ### 4. Тесты (src/test/)
-![Распределение тестов](images/tests_distribution.png)
+<img src="https://github.com/fpmi-pmvs2025/pmvs11a-lab8-the-seal-army/blob/f376e8f1421231fb36f22e160b1f776dbc767f31/assets/Diagrams/testDiagram.png" alt="Распределение тестов" width="600"/>
 
 ## Полная структура
 ```gherkin
