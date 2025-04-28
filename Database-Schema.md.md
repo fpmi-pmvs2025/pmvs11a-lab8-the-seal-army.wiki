@@ -13,4 +13,4 @@ erDiagram
     }
 ```
 ## SQL-файл
-[SQL](sql/create_tables.sql)
+[SQL](https://github.com/fpmi-pmvs2025/pmvs11a-lab8-the-seal-army/blob/docs/assets/Database/script.sql)
