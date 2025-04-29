@@ -4,7 +4,6 @@
 ```mermaid
 graph TD
     A[SuperWeather] --> B[app]
-    A --> C[.github/workflows]
     A --> D[assets]
     B --> E[src/main]
     B --> F[src/test]
@@ -61,9 +60,6 @@ SuperWeather/
 │   │       └── java/by/bsu/superweather/
 │   │           ├── UITests.kt
 │   │           └── DatabaseTests.kt
-├── .github/
-│   └── workflows/
-│       └── android-ci.yml
 └── assets/
     ├── screenshots/
     └── diagrams/
