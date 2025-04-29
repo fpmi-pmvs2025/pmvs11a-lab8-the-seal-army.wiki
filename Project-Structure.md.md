@@ -5,7 +5,6 @@
 graph TD
     A[pmvs11a-lab8-the-seal-army] --> B[README.md]
     A --> C[assets]
-    C --> C1[_config.yml]
     C --> C2[Database/]
     C --> C3[Diagrams/]
     C --> C4[Screenshots/]
@@ -128,7 +127,6 @@ graph LR
 pmvs11a-lab8-the-seal-army/
 ├── README.md
 ├── assets/
-│   ├── _config.yml
 │   ├── Database/
 │   │   
 │   ├── Diagrams/
