@@ -44,6 +44,14 @@ graph TD
 
     F --> L[test]
 
+    A --> M[docs]
+    M --> M1[_config.yml]
+    M --> M2[Functional-Requirements.md]
+    M --> M3[Project-Structure.md]
+    M --> M4[Specifications.md]
+    M --> M5[Database-Schema.md]
+    M --> M6[index.md]
+    M --> M7[Presentation.md]
 ```
 ## Ключевые директории и файлы
 
@@ -131,42 +139,48 @@ pmvs11a-lab8-the-seal-army/
 │   │   
 │   ├── Diagrams/
 │   │  
-│   │   
-│   │   
 │   └── Screenshots/
 │       
+├── docs/
+│   ├── _config.yml
+│   ├── index.md
+│   ├── Functional-Requirements.md
+│   ├── Project-Structure.md
+│   ├── Specifications.md
+│   ├── Presentation.md
+│   └── Database-Schema.md
 └── SuperWeather/
     └── app/
-       └── src/
-           ├── androidTest/
-           │   └── java/by/bsu/superweather/
-           │       ├── ExampleInstrumentedTest.kt
-           │       ├── MainActivityTest.kt
-           │       ├── UITest.kt
-           │       └── WeatherUITest.kt
-           ├── main/
-           │   ├── AndroidManifest.xml
-           │   ├── app_icon-playstore.png
-           │   ├── java/by/bsu/superweather/
-           │   │   ├── data/
-           │   │   │   ├── CityDatabaseHelper.kt
-           │   │   │   └── Data.kt
-           │   │   ├── files/
-           │   │   │   ├── UI.kt
-           │   │   │   └── Weather.kt
-           │   │   ├── ui/
-           │   │   │   └── theme/
-           │   │   │       ├── Color.kt
-           │   │   │       ├── Theme.kt
-           │   │   │       └── Type.kt
-           │   │   └── MainActivity.kt
-           │   └── res/
-           │       
-           └── test/
-               └── java/by/bsu/superweather/
-                   ├── CityDatabaseHelperTest.kt
-                   ├── DataTest.kt
-                   ├── ExampleUnitTest.kt
-                   └── WeatherTest.kt
+        └── src/
+            ├── androidTest/
+            │   └── java/by/bsu/superweather/
+            │       ├── ExampleInstrumentedTest.kt
+            │       ├── MainActivityTest.kt
+            │       ├── UITest.kt
+            │       └── WeatherUITest.kt
+            ├── main/
+            │   ├── AndroidManifest.xml
+            │   ├── app_icon-playstore.png
+            │   ├── java/by/bsu/superweather/
+            │   │   ├── data/
+            │   │   │   ├── CityDatabaseHelper.kt
+            │   │   │   └── Data.kt
+            │   │   ├── files/
+            │   │   │   ├── UI.kt
+            │   │   │   └── Weather.kt
+            │   │   ├── ui/
+            │   │   │   └── theme/
+            │   │   │       ├── Color.kt
+            │   │   │       ├── Theme.kt
+            │   │   │       └── Type.kt
+            │   │   └── MainActivity.kt
+            │   └── res/
+            │       
+            └── test/
+                └── java/by/bsu/superweather/
+                    ├── CityDatabaseHelperTest.kt
+                    ├── DataTest.kt
+                    ├── ExampleUnitTest.kt
+                    └── WeatherTest.kt
     
 ```
